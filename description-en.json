@@ -1,4 +1,5 @@
 {
+  "description": "Operational telemetry datasource scaffold that emits configured process/service telemetry payloads for observability pipelines.",
   "domainCategory": "Data & Analytics",
   "subjectiveTechnologyElement": "KnowledgeHooks",
   "publisher": "BrainBoost Ltd.",
@@ -9,7 +10,7 @@
     {
       "type": "splitList",
       "title": "Ops Telemetry",
-      "text": "Subjective datasource implementation for SubjectiveOpsTelemetryDataSource.",
+      "text": "Operational telemetry datasource scaffold that emits configured process/service telemetry payloads for observability pipelines.",
       "image": {
         "src": "/subjective_ops_telemetry_datasource/icon.svg",
         "alt": "Ops Telemetry icon"
